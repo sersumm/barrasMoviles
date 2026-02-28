@@ -132,6 +132,13 @@ h1, h2, h3, h4, h5, h6 {
     background-color: transparent;
 }
 
+.navbar > .container {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+}
+
 .navbar.scrolled {
     background-color: rgba(251, 249, 236, 0.97);
     padding: 0.6rem 0;
@@ -146,6 +153,7 @@ h1, h2, h3, h4, h5, h6 {
     letter-spacing: 3px;
     color: #fff !important;
     transition: color 0.3s ease;
+    flex-shrink: 0;
 }
 
 .navbar.scrolled .navbar-brand {
@@ -192,11 +200,20 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .navbar-toggler {
-    border: 2px solid rgba(255,255,255,0.5);
+    border: 2px solid rgba(255,255,255,0.7);
     padding: 0.4rem 0.6rem;
+    flex-shrink: 0;
+    order: 2;
+    display: none;
+}
+
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 3px rgba(198, 165, 100, 0.3);
 }
 
 .navbar-toggler-icon {
+    width: 1.25em;
+    height: 1.25em;
     background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.9%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
 }
 
@@ -206,6 +223,12 @@ h1, h2, h3, h4, h5, h6 {
 
 .navbar.scrolled .navbar-toggler-icon {
     background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2830, 30, 30, 0.9%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* Navbar collapse wrapper */
+.navbar-collapse {
+    flex-grow: 1;
+    justify-content: center;
 }
 
 /* --- Floating Buttons --- */
@@ -861,8 +884,23 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /* --- Responsive --- */
+
+/* Show toggler below lg breakpoint (992px) since we use navbar-expand-lg */
 @media (max-width: 991.98px) {
+    .navbar-toggler {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .navbar > .container {
+        flex-wrap: wrap;
+    }
+
     .navbar-collapse {
+        flex-basis: 100%;
+        width: 100%;
+        order: 3;
         background-color: rgba(251, 249, 236, 0.98);
         border-radius: 12px;
         padding: 1rem;
@@ -876,8 +914,22 @@ h1, h2, h3, h4, h5, h6 {
         border-radius: 6px;
     }
 
+    .navbar-collapse .nav-link::after {
+        display: none;
+    }
+
     .navbar-collapse .nav-link:hover {
         background-color: rgba(198, 165, 100, 0.1);
+    }
+
+    .navbar-collapse .navbar-nav {
+        align-items: stretch !important;
+    }
+
+    .navbar-collapse .btn-gold {
+        display: block;
+        text-align: center;
+        margin-top: 0.5rem;
     }
 
     .hero-title {
@@ -943,6 +995,12 @@ h1, h2, h3, h4, h5, h6 {
         height: 48px;
         font-size: 1.3rem;
     }
+}
+
+@media (max-width: 575.98px) {
+    .premisas-grid {
+        grid-template-columns: 1fr;
+    }
 
     .hero-cta .btn {
         width: 100%;
@@ -950,11 +1008,5 @@ h1, h2, h3, h4, h5, h6 {
 
     .hero-cta .ms-3 {
         margin-left: 0 !important;
-    }
-}
-
-@media (max-width: 575.98px) {
-    .premisas-grid {
-        grid-template-columns: 1fr;
     }
 }
