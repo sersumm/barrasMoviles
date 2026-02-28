@@ -4,111 +4,441 @@
     <meta charset="UTF-8">
     <title>BOSTON | Barras Móviles</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Boston Barras Móviles: servicio de coctelería profesional, bartenders especializados y barras de diseño para eventos corporativos, casamientos, cumpleaños y fiestas en Olavarría y alrededores.">
+    <meta name="keywords" content="barras móviles, coctelería para eventos, bartenders Olavarría, barra de tragos, evento corporativo, casamiento, cumpleaños, bar móvil, coctelería de autor, Boston barras">
+    <meta name="author" content="Boston Barras Móviles">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="BOSTON | Barras Móviles - Coctelería para Eventos">
+    <meta property="og:description" content="Coctelería de calidad y bartenders especializados para tu evento. Servicio profesional en Olavarría y alrededores.">
+    <meta property="og:type" content="website">
 
     <!-- Bootstrap 5 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- AOS Animations -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
 
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<!-- <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<!-- Navbar -->
+<nav class="navbar navbar-expand-sm fixed-top" id="mainNav">
     <div class="container">
-        <a class="navbar-brand gold-text fw-bold" href="#">BOSTON</a>
-        <a href="https://wa.link/qos3hg" target="_blank" class="btn btn-gold">Reservar Ahora</a>
-    </div>
-</nav> -->
-<nav class="navbar navbar-expand-lg fixed-top">
-    <div class="container">
-        <a class="navbar-brand gold-text fw-bold" href="#">BOSTON</a>
-        <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <a class="navbar-brand" href="#">Boston</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir navegación">
             <span class="navbar-toggler-icon"></span>
         </button>
-        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-            <ul class="navbar-nav">
+        <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+            <ul class="navbar-nav align-items-lg-center">
+                <li class="nav-item"><a class="nav-link" href="#quienes-somos">Nosotros</a></li>
                 <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
-                <li class="nav-item"><a class="nav-link" href="#eventos">Eventos</a></li>
-                <li class="nav-item"><a class="nav-link" href="#franquicias">Franquicias</a></li>
+                <li class="nav-item"><a class="nav-link" href="#adicionales">Adicionales</a></li>
+                <li class="nav-item"><a class="nav-link" href="#corporativos">Corporativos</a></li>
+                <li class="nav-item"><a class="nav-link" href="#testimonios">Testimonios</a></li>
                 <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                <li class="nav-item ms-lg-3">
+                    <a class="btn btn-gold btn-sm px-3" href="https://wa.me/5492284227048" target="_blank" rel="noopener">
+                        <i class="bi bi-whatsapp me-1"></i> Cotizar
+                    </a>
+                </li>
             </ul>
         </div>
     </div>
 </nav>
 
-<section class="hero">
+<!-- Floating Buttons -->
+<div class="floating-buttons">
+    <a href="https://wa.me/5492284227048" target="_blank" rel="noopener" class="floating-btn whatsapp-btn" aria-label="Contactar por WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+    <a href="https://www.instagram.com/boston.barras?igsh=bmtwbXFpN3Fpam1t&utm_source=qr" target="_blank" rel="noopener" class="floating-btn instagram-btn" aria-label="Seguir en Instagram">
+        <i class="bi bi-instagram"></i>
+    </a>
+</div>
+
+<!-- Hero -->
+<header class="hero" id="inicio">
+    <div class="hero-overlay"></div>
     <div class="container hero-content">
-        <h1 class="display-4 fw-bold">Convertimos tu evento en una experiencia inolvidable</h1>
-        <p class="lead">Coctelería de calidad & bartenders especializados en Provincia de Buenos Aires</p>
-        <a href="https://wa.link/qos3hg" target="_blank" class="btn btn-gold btn-lg mt-3">Cotizar por WhatsApp</a>
+        <p class="hero-tagline" data-aos="fade-down" data-aos-delay="100">Un bar en tu evento</p>
+        <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">Boston</h1>
+        <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="400">Coctelería de calidad &amp; bartenders especializados</p>
+        <div class="hero-cta" data-aos="fade-up" data-aos-delay="600">
+            <a href="#quienes-somos" class="btn btn-outline-light btn-lg ms-3">Conocenos</a>
+        </div>
     </div>
-</section>
+    <a href="#quienes-somos" class="hero-scroll" aria-label="Desplazar hacia abajo">
+        <i class="bi bi-chevron-double-down"></i>
+    </a>
+</header>
 
-<section class="section-light text-center">
+<!-- Quienes Somos -->
+<section id="quienes-somos" class="section-about">
     <div class="container">
-        <h2 class="gold-text mb-4">Un bar profesional en tu evento</h2>
-        <p>En BOSTON llevamos una barra móvil elegante, equipada y lista para brindar una experiencia premium en todo tipo de eventos donde se pueda consumir alcohol.</p>
-    </div>
-</section>
-
-<section class="text-center">
-    <div class="container">
-        <h2 class="gold-text mb-5">Nuestros Servicios</h2>
-        <div class="row">
-            <div class="col-md-4">
-                <h5>Barra Móvil Completa</h5>
-                <p>Montaje profesional adaptado a tu evento.</p>
+        <div class="row align-items-center">
+            <div class="col-lg-6" data-aos="fade-right">
+                <span class="section-label">Quiénes somos</span>
+                <h2 class="section-title">Somos <span class="gold-text">Boston</span></h2>
+                <p class="about-lead">Dicen que todo bartender tiene su herramienta favorita... y Boston tomó la suya para crear su identidad.</p>
+                <p>La coctelera Boston, esa clásica de dos piezas que usan todos los bartenders porque es práctica, rápida y nunca falla. Y así queríamos que fuera nuestro servicio: ágil, versátil y detallista, como esa coctelera que te eleva la noche.</p>
+                <p>Por eso nos llamamos Boston. Porque estamos para mezclar momentos, sumar buena energía y hacer que cada trago en tu evento salga perfecto. Tan simple y tan real como eso.</p>
+                <p class="about-highlight">Llevamos la coctelería a otro nivel: bares de diseño, cócteles de autor, cristalería impecable y un equipo que sabe cómo hacer que la noche fluya. Nos metemos en cada detalle para que tu evento no solo se vea increíble, sino que se sienta inolvidable.</p>
+                <p class="about-bold">Porque una buena barra no acompaña la fiesta: la hace.</p>
             </div>
-            <div class="col-md-4">
-                <h5>Coctelería de Autor</h5>
-                <p>Tragos clásicos y personalizados.</p>
+            <div class="col-lg-6" data-aos="fade-left">
+                <div class="premisas-grid">
+                    <div class="premisa-card">
+                        <div class="premisa-icon"><i class="bi bi-fire"></i></div>
+                        <h4>Pasión</h4>
+                        <p>Amamos lo que hacemos y se nota en cada trago que servimos.</p>
+                    </div>
+                    <div class="premisa-card">
+                        <div class="premisa-icon"><i class="bi bi-lightbulb"></i></div>
+                        <h4>Creatividad</h4>
+                        <p>Cada evento es único y merece propuestas originales.</p>
+                    </div>
+                    <div class="premisa-card">
+                        <div class="premisa-icon"><i class="bi bi-shield-check"></i></div>
+                        <h4>Compromiso</h4>
+                        <p>Estamos hasta en el más mínimo detalle de tu evento.</p>
+                    </div>
+                    <div class="premisa-card">
+                        <div class="premisa-icon"><i class="bi bi-star"></i></div>
+                        <h4>Excelencia</h4>
+                        <p>Servicio premium que supera expectativas siempre.</p>
+                    </div>
+                </div>
             </div>
-            <div class="col-md-4">
-                <h5>Bartenders Especializados</h5>
-                <p>Atención profesional y estética impecable.</p>
+        </div>
+        <div class="row mt-5">
+            <div class="col-lg-8 mx-auto text-center" data-aos="fade-up">
+                <div class="cta-box">
+                    <p class="cta-text">En Boston creamos experiencias inolvidables y nos encargamos de todo, estamos hasta en el más mínimo detalle.</p>
+                    <p class="cta-subtext">Contactanos por WhatsApp, te asesoramos y cotizamos tu evento de manera personalizada.</p>
+                    <a href="https://wa.me/5492284227048" target="_blank" rel="noopener" class="btn btn-gold">
+                        <i class="bi bi-whatsapp me-2"></i>Asesoramiento personalizado
+                    </a>
+                </div>
             </div>
         </div>
     </div>
 </section>
 
-<section>
+<!-- Servicios -->
+<section id="servicios" class="section-services">
+    <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <span class="section-label">Nuestros servicios</span>
+            <h2 class="section-title">Elegí tu experiencia <span class="gold-text">Boston</span></h2>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-card">
+                    <div class="service-icon"><i class="bi bi-cup-straw"></i></div>
+                    <h3>Bar Clásico</h3>
+                    <p>La opción que nunca falla: coctelería clásica, estética cuidada y servicio completo. Cócteles que todos conocen, atención ágil y una barra que acompaña perfecto cualquier tipo de evento.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-card featured">
+                    <div class="service-badge">Premium</div>
+                    <div class="service-icon"><i class="bi bi-gem"></i></div>
+                    <h3>Bar Boston</h3>
+                    <p>El upgrade que transforma la noche: cócteles de autor, cristalería premium, detalles más finos y una experiencia pensada para sorprender. El bar para quienes quieren elevar su evento de verdad.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-card">
+                    <div class="service-icon"><i class="bi bi-emoji-smile"></i></div>
+                    <h3>Bar Teens</h3>
+                    <p>Diversión asegurada sin alcohol: smoothies, frapuccinos, mocktails, milkshakes y jugos naturales. Color, frescura y propuestas pensadas para fiestas de adolescentes y eventos familiares.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                <div class="service-card">
+                    <div class="service-icon"><i class="bi bi-people"></i></div>
+                    <h3>Bartenders y Mobiliario</h3>
+                    <p>Bartenders profesionales que preparan cócteles increíbles y le ponen toda la onda, junto a un mobiliario impecable que hace que el bar se vea tan bien como se sirve.</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-5" data-aos="fade-up">
+            <p class="services-cta-text">Vos elegís el tipo de experiencia. Escribinos y te asesoramos para encontrar el bar ideal para tu evento.</p>
+            <a href="https://wa.me/5492284227048" target="_blank" rel="noopener" class="btn btn-gold">
+                <i class="bi bi-whatsapp me-2"></i>Elegir mi bar
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Servicios Adicionales -->
+<section id="adicionales" class="section-adicionales">
+    <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <span class="section-label">Servicios adicionales</span>
+            <h2 class="section-title">Adicionales que elevan <span class="gold-text">tu noche</span></h2>
+            <p class="section-subtitle">Propuestas innovadoras para tu evento</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="adicional-card">
+                    <div class="adicional-img">
+                        <img src="images/punto-frio.jpg" alt="Punto de frío con conservadora de hielo y cervezas para eventos" loading="lazy">
+                    </div>
+                    <div class="adicional-body">
+                        <h3>Punto de Frío</h3>
+                        <p>Con el punto de frío podés enfriar cualquier tipo de bebida durante tu evento. Clave en la recepción. Porque la cerveza también merece su momento.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="adicional-card">
+                    <div class="adicional-img">
+                        <img src="images/carrito-shots.jpg" alt="Carrito de shots para pista de baile en eventos" loading="lazy">
+                    </div>
+                    <div class="adicional-body">
+                        <h3>Carrito de Shots</h3>
+                        <p>Llevamos un carro de shots a la pista de baile para que brinden mientras se divierten bailando. El único y más buscado de la noche.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="adicional-card">
+                    <div class="adicional-img">
+                        <img src="images/cerveza-tirada.jpg" alt="Bar de cerveza tirada para recepción de eventos" loading="lazy">
+                    </div>
+                    <div class="adicional-body">
+                        <h3>Bar de Cerveza Tirada</h3>
+                        <p>Recibimos a tus invitados con una recepción de cerveza bien fría lista para celebrar ese momento tan especial.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
+                <div class="adicional-card">
+                    <div class="adicional-img">
+                        <img src="images/gin-tirado.jpg" alt="Estación de gin tonic para eventos premium" loading="lazy">
+                    </div>
+                    <div class="adicional-body">
+                        <h3>Gin Tirado</h3>
+                        <p>Una estación lista para servir gin tonic perfecto, frío y balanceado. Rápido, estético y siempre a la altura de tu evento.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Eventos Corporativos -->
+<section id="corporativos" class="section-corporativos">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6" data-aos="fade-right">
+                <span class="section-label">Eventos corporativos</span>
+                <h2 class="section-title">Experiencias para <span class="gold-text">empresas</span></h2>
+                <p>Creamos experiencias de coctelería a medida para eventos corporativos: lanzamientos de producto, after-office, cenas de fin de año, team building y más.</p>
+                <p>Nuestro equipo se adapta a las necesidades de cada empresa, brindando un servicio profesional que refleja la imagen de tu marca.</p>
+                <ul class="corp-list">
+                    <li><i class="bi bi-check-circle-fill"></i> Lanzamientos de producto</li>
+                    <li><i class="bi bi-check-circle-fill"></i> After-office y cenas empresariales</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Team building con coctelería</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Fiestas de fin de año</li>
+                    <li><i class="bi bi-check-circle-fill"></i> Branding personalizado en la barra</li>
+                </ul>
+                <a href="https://wa.me/5492284227048" target="_blank" rel="noopener" class="btn btn-gold">
+                    <i class="bi bi-whatsapp me-2"></i>Consultar para empresa
+                </a>
+            </div>
+            <div class="col-lg-6 mt-4 mt-lg-0" data-aos="fade-left">
+                <div class="corp-image-wrapper">
+                    <img src="images/evento-corporativo.jpg" alt="Evento corporativo con barra móvil Boston" class="img-fluid rounded-3" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonios -->
+<section id="testimonios" class="section-testimonios">
+    <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <span class="section-label">Testimonios</span>
+            <h2 class="section-title">Lo que dicen <span class="gold-text">nuestros clientes</span></h2>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">"Excelente servicio y atención impecable. La barra fue lo más comentado de toda la fiesta. Superaron nuestras expectativas."</p>
+                    <div class="testimonial-author">
+                        <strong>Lucía M.</strong>
+                        <span>Casamiento</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">"Profesionales y elegantes. Contratamos el servicio premium para nuestro evento corporativo y quedamos encantados con los tragos de autor."</p>
+                    <div class="testimonial-author">
+                        <strong>Martín R.</strong>
+                        <span>Evento Corporativo</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                    </div>
+                    <p class="testimonial-text">"El bar teens fue un éxito total en el cumple de mi hija. Los chicos no pararon de pedir tragos. Se divirtieron muchísimo."</p>
+                    <div class="testimonial-author">
+                        <strong>Carolina S.</strong>
+                        <span>Cumpleaños de 15</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="section-cta">
     <div class="container text-center">
-        <h2 class="gold-text mb-5">Momentos Boston</h2>
-        <div class="row g-3">
-            <div class="col-md-4"><img src="https://images.unsplash.com/photo-1582452268292-42a5b3d5a0e6?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded"></div>
-            <div class="col-md-4"><img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded"></div>
-            <div class="col-md-4"><img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded"></div>
+        <div data-aos="zoom-in">
+            <h2 class="cta-title">¿Estás planeando un evento?</h2>
+            <p class="cta-subtitle">Armamos la propuesta ideal para vos</p>
+            <a href="#contacto" class="btn btn-gold btn-lg">Escribinos ahora</a>
         </div>
     </div>
 </section>
 
-<section class="text-center">
+<!-- Contacto -->
+<section id="contacto" class="section-contacto">
     <div class="container">
-        <h2 class="gold-text mb-4">¿Por qué elegirnos?</h2>
-        <p>Estética premium, puntualidad, organización y una experiencia pensada para que vos solo disfrutes.</p>
+        <div class="row">
+            <div class="col-lg-5 mb-4 mb-lg-0" data-aos="fade-right">
+                <span class="section-label">Contacto</span>
+                <h2 class="section-title">Escribinos</h2>
+                <p>Completá el formulario y nos ponemos en contacto para asesorarte y cotizar tu evento de manera personalizada.</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="bi bi-geo-alt-fill"></i>
+                        <div>
+                            <strong>Ubicación</strong>
+                            <span>Olavarría, Buenos Aires</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="bi bi-whatsapp"></i>
+                        <div>
+                            <strong>WhatsApp</strong>
+                            <a href="https://wa.me/5492284227048" target="_blank" rel="noopener">2284 227048</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="bi bi-instagram"></i>
+                        <div>
+                            <strong>Instagram</strong>
+                            <a href="https://www.instagram.com/boston.barras?igsh=bmtwbXFpN3Fpam1t&utm_source=qr" target="_blank" rel="noopener">@boston.barras</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-7" data-aos="fade-left">
+                <form class="contact-form" id="contactForm">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label for="nombre" class="form-label">Nombre y apellido</label>
+                            <input type="text" class="form-control" id="nombre" name="nombre" required placeholder="Tu nombre completo">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="telefono" class="form-label">Número de teléfono</label>
+                            <input type="tel" class="form-control" id="telefono" name="telefono" required placeholder="Tu teléfono">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" name="email" required placeholder="tu@email.com">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="fecha" class="form-label">Fecha del evento</label>
+                            <input type="date" class="form-control" id="fecha" name="fecha" required>
+                        </div>
+                        <div class="col-12">
+                            <label for="lugar" class="form-label">Lugar del evento</label>
+                            <input type="text" class="form-control" id="lugar" name="lugar" placeholder="Salón, quinta, dirección...">
+                        </div>
+                        <div class="col-12">
+                            <label for="mensaje" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="mensaje" name="mensaje" rows="4" placeholder="Contanos sobre tu evento..."></textarea>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-gold btn-lg w-100">
+                                <i class="bi bi-send me-2"></i>Enviar consulta
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
     </div>
 </section>
 
-<section class="text-center">
+<!-- Footer -->
+<footer class="site-footer">
     <div class="container">
-        <h2 class="gold-text mb-4">Lo que dicen nuestros clientes</h2>
-        <p>"Excelente servicio y atención impecable." – Evento Social</p>
-        <p>"Profesionales y elegantes." – Evento Corporativo</p>
+        <div class="row align-items-center">
+            <div class="col-md-4 text-center text-md-start mb-3 mb-md-0">
+                <span class="footer-brand">BOSTON</span>
+                <p class="footer-tagline">Un bar en tu evento</p>
+            </div>
+            <div class="col-md-4 text-center mb-3 mb-md-0">
+                <div class="footer-social">
+                    <a href="https://wa.me/5492284227048" target="_blank" rel="noopener" aria-label="WhatsApp">
+                        <i class="bi bi-whatsapp"></i>
+                    </a>
+                    <a href="https://www.instagram.com/boston.barras?igsh=bmtwbXFpN3Fpam1t&utm_source=qr" target="_blank" rel="noopener" aria-label="Instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-4 text-center text-md-end">
+                <p class="footer-location">Olavarría, Buenos Aires</p>
+                <p class="footer-phone">2284 227048</p>
+            </div>
+        </div>
+        <hr class="footer-divider">
+        <p class="footer-copy text-center">Boston Barras Móviles. Todos los derechos reservados.</p>
     </div>
-</section>
-
-<section class="text-center">
-    <div class="container">
-        <h2 class="gold-text mb-3">Reservá tu fecha hoy</h2>
-        <a href="https://wa.link/qos3hg" class="btn btn-gold btn-lg">Quiero mi barra en mi evento</a>
-    </div>
-</section>
-
-<footer>
-    <p>BOSTON Barras Móviles - Provincia de Buenos Aires</p>
-    <p>Tel: 2284227048 | Instagram: @boston.barras</p>
 </footer>
 
-<script type="module" src="index.js"></script>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- AOS JS -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<!-- Custom JS -->
+<script src="index.js"></script>
 
 </body>
 </html>
