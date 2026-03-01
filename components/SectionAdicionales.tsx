@@ -35,7 +35,7 @@ export default function SectionAdicionales() {
           <span className="inline-block font-sans text-xs font-semibold tracking-[3px] uppercase text-gold mb-3">
             Servicios adicionales
           </span>
-          <h2 className="font-serif text-[2.5rem] font-bold text-dark mb-6 max-lg:text-[2rem] max-md:text-[1.75rem] max-sm:text-[1.5rem]">
+          <h2 className="font-serif text-[2.5rem] font-bold text-dark mb-6 text-balance max-lg:text-[2rem] max-md:text-[1.75rem] max-sm:text-[1.5rem]">
             Adicionales que elevan <span className="text-gold">tu noche</span>
           </h2>
           <p className="text-[1.1rem] text-text-light max-w-[600px] mx-auto">
@@ -47,15 +47,15 @@ export default function SectionAdicionales() {
           {adicionales.map((item) => (
             <div
               key={item.title}
-              className="group bg-white rounded-2xl overflow-hidden border border-gold/12 flex flex-col h-full adicional-hover"
+              className="group bg-white rounded-2xl overflow-hidden border border-gold/[0.12] flex flex-col h-full adicional-hover"
             >
-              <div className="h-[220px] max-md:h-[180px] max-sm:h-[160px] overflow-hidden shrink-0">
+              <div className="h-[220px] max-md:h-[180px] max-sm:h-[160px] overflow-hidden shrink-0 relative">
                 <Image
                   src={item.img}
                   alt={item.alt}
-                  width={600}
-                  height={220}
-                  className="w-full h-full object-cover img-zoom"
+                  fill
+                  className="object-cover img-zoom"
+                  sizes="(max-width: 768px) 100vw, 50vw"
                   loading="lazy"
                 />
               </div>

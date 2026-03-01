@@ -5,7 +5,7 @@
    Palette: #fbf9ec, #c6a564, #7c774f, #e9cc9a, #1e1e1e
    ============================================= */
 
-@theme {
+@theme inline {
   --color-bg: #fbf9ec;
   --color-gold: #c6a564;
   --color-gold-dark: #b08d4a;
@@ -15,6 +15,7 @@
   --color-dark-soft: #2a2a2a;
   --color-text: #3a3a3a;
   --color-text-light: #6b6b6b;
+  --color-border-input: #e0ddd0;
   --font-sans: var(--font-inter), system-ui, sans-serif;
   --font-serif: var(--font-playfair), Georgia, serif;
 }
@@ -30,7 +31,6 @@ body {
   background-color: var(--color-bg);
   color: var(--color-text);
   line-height: 1.6;
-  overflow-x: hidden;
 }
 
 img {
@@ -46,6 +46,12 @@ h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-serif);
   color: var(--color-dark);
   line-height: 1.2;
+}
+
+/* --- Focus visible for keyboard navigation --- */
+*:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
 }
 
 /* --- Bounce animation for hero scroll arrow --- */
@@ -221,6 +227,22 @@ h1, h2, h3, h4, h5, h6 {
 /* --- Hamburger Icon --- */
 .hamburger-line {
   transition: all 0.3s ease;
+}
+
+/* --- Mobile nav animation --- */
+.mobile-nav-enter {
+  animation: mobileNavIn 0.25s ease-out forwards;
+}
+
+@keyframes mobileNavIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 /* --- Mobile nav dropdown --- */

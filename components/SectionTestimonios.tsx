@@ -1,3 +1,5 @@
+import { StarFillIcon } from "@/components/icons"
+
 const testimonials = [
   {
     text: "Excelente servicio y atencion impecable. La barra fue lo mas comentado de toda la fiesta. Superaron nuestras expectativas.",
@@ -24,7 +26,7 @@ export default function SectionTestimonios() {
           <span className="inline-block font-sans text-xs font-semibold tracking-[3px] uppercase text-gold mb-3">
             Testimonios
           </span>
-          <h2 className="font-serif text-[2.5rem] font-bold text-dark mb-6 max-lg:text-[2rem] max-md:text-[1.75rem] max-sm:text-[1.5rem]">
+          <h2 className="font-serif text-[2.5rem] font-bold text-dark mb-6 text-balance max-lg:text-[2rem] max-md:text-[1.75rem] max-sm:text-[1.5rem]">
             Lo que dicen{" "}
             <span className="text-gold">nuestros clientes</span>
           </h2>
@@ -34,16 +36,16 @@ export default function SectionTestimonios() {
           {testimonials.map((t) => (
             <div
               key={t.author}
-              className="bg-white border border-gold/12 rounded-2xl p-8 h-full testimonial-hover max-md:p-6"
+              className="bg-white border border-gold/[0.12] rounded-2xl p-8 h-full testimonial-hover max-md:p-6"
             >
-              <div className="flex gap-1 text-gold text-[0.9rem] mb-4">
+              <div className="flex gap-1 text-gold text-[0.9rem] mb-4" aria-label={`Valoracion: 5 de 5 estrellas`}>
                 {[...Array(5)].map((_, i) => (
                   <StarFillIcon key={i} />
                 ))}
               </div>
-              <p className="italic text-text text-[0.95rem] leading-relaxed mb-5">
+              <blockquote className="italic text-text text-[0.95rem] leading-relaxed mb-5">
                 {`"${t.text}"`}
-              </p>
+              </blockquote>
               <div>
                 <strong className="block text-[0.95rem] text-dark">
                   {t.author}
@@ -55,13 +57,5 @@ export default function SectionTestimonios() {
         </div>
       </div>
     </section>
-  )
-}
-
-function StarFillIcon() {
-  return (
-    <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 16 16">
-      <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z" />
-    </svg>
   )
 }

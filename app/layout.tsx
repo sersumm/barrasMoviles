@@ -1,17 +1,19 @@
 import type { Metadata, Viewport } from "next"
 import { Inter, Playfair_Display } from "next/font/google"
-import "./globals.css"
 import Script from "next/script"
+import "./globals.css"
 
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
+  display: "swap",
 })
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
   variable: "--font-playfair",
   weight: ["400", "500", "600", "700"],
+  display: "swap",
 })
 
 export const metadata: Metadata = {
@@ -27,6 +29,8 @@ export const metadata: Metadata = {
     description:
       "Cocteleria de calidad y bartenders especializados para tu evento. Servicio profesional en Olavarria y alrededores.",
     type: "website",
+    locale: "es_AR",
+    siteName: "Boston Barras Moviles",
   },
 }
 
@@ -43,8 +47,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="es" className={`${inter.variable} ${playfair.variable}`}>
-      <head>
-        {/* Google Analytics 4 */}
+      <body className="font-sans antialiased bg-bg text-text">
+        {children}
+        {/* Google Analytics 4 - replace G-XXXXXXXXXX with your measurement ID */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"
           strategy="afterInteractive"
@@ -60,8 +65,7 @@ export default function RootLayout({
             gtag('config', 'G-XXXXXXXXXX');
           `}
         </Script>
-      </head>
-      <body className="font-sans bg-bg text-text">{children}</body>
+      </body>
     </html>
   )
 }
