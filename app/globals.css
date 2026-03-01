@@ -1,0 +1,235 @@
+@import "tailwindcss";
+
+/* =============================================
+   BOSTON BARRAS MOVILES - Global Styles
+   Palette: #fbf9ec, #c6a564, #7c774f, #e9cc9a, #1e1e1e
+   ============================================= */
+
+@theme {
+  --color-bg: #fbf9ec;
+  --color-gold: #c6a564;
+  --color-gold-dark: #b08d4a;
+  --color-olive: #7c774f;
+  --color-beige: #e9cc9a;
+  --color-dark: #1e1e1e;
+  --color-dark-soft: #2a2a2a;
+  --color-text: #3a3a3a;
+  --color-text-light: #6b6b6b;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-serif: var(--font-playfair), Georgia, serif;
+}
+
+/* --- Reset & Base --- */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  color: var(--color-dark);
+  line-height: 1.2;
+}
+
+/* --- Bounce animation for hero scroll arrow --- */
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+  40% { transform: translateX(-50%) translateY(-10px); }
+  60% { transform: translateX(-50%) translateY(-5px); }
+}
+
+.animate-hero-bounce {
+  animation: bounce 2s infinite;
+}
+
+/* --- Navbar scroll effect transition --- */
+.navbar-transition {
+  transition: all 0.4s ease;
+}
+
+/* --- Nav link underline effect --- */
+.nav-link-underline {
+  position: relative;
+}
+
+.nav-link-underline::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background-color: var(--color-gold);
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.nav-link-underline:hover::after,
+.nav-link-underline.active::after {
+  width: 60%;
+}
+
+/* --- Card hover effects --- */
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+}
+
+.service-card-hover {
+  transition: all 0.4s ease;
+}
+
+.service-card-hover:hover {
+  transform: translateY(-6px);
+  border-color: var(--color-gold);
+  box-shadow: 0 12px 35px rgba(198, 165, 100, 0.15);
+}
+
+.service-card-hover:hover .service-icon-el {
+  background-color: var(--color-gold);
+  color: var(--color-dark);
+}
+
+/* --- Image zoom on hover --- */
+.img-zoom {
+  transition: transform 0.5s ease;
+}
+
+.group:hover .img-zoom {
+  transform: scale(1.05);
+}
+
+/* --- Floating button effects --- */
+.floating-btn-base {
+  transition: all 0.3s ease;
+}
+
+.floating-btn-base:hover {
+  transform: scale(1.1);
+}
+
+/* --- Button effects --- */
+.btn-gold-custom {
+  transition: all 0.3s ease;
+}
+
+.btn-gold-custom:hover {
+  background-color: var(--color-gold-dark);
+  border-color: var(--color-gold-dark);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(198, 165, 100, 0.35);
+}
+
+.btn-outline-custom {
+  transition: all 0.3s ease;
+}
+
+.btn-outline-custom:hover {
+  background-color: #fff;
+  color: var(--color-dark);
+  border-color: #fff;
+}
+
+/* --- Form focus states --- */
+.form-input-custom:focus {
+  border-color: var(--color-gold);
+  box-shadow: 0 0 0 3px rgba(198, 165, 100, 0.15);
+  background-color: #fff;
+  outline: none;
+}
+
+.form-input-custom::placeholder {
+  color: #b5b3a8;
+}
+
+/* --- Footer social hover --- */
+.footer-social-link {
+  transition: all 0.3s ease;
+}
+
+.footer-social-link:hover {
+  background-color: var(--color-gold);
+  border-color: var(--color-gold);
+  color: var(--color-dark);
+}
+
+/* --- Premisa card hover --- */
+.premisa-hover {
+  transition: all 0.3s ease;
+}
+
+.premisa-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(198, 165, 100, 0.15);
+  border-color: var(--color-gold);
+}
+
+/* --- CTA section radial gradient background --- */
+.cta-radial::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(ellipse at center, rgba(198, 165, 100, 0.08) 0%, transparent 70%);
+}
+
+/* --- Testimonial card hover --- */
+.testimonial-hover {
+  transition: all 0.3s ease;
+}
+
+.testimonial-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+  border-color: var(--color-gold);
+}
+
+/* --- Adicional card hover --- */
+.adicional-hover {
+  transition: all 0.3s ease;
+}
+
+.adicional-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.08);
+  border-color: var(--color-gold);
+}
+
+/* --- Hamburger Icon --- */
+.hamburger-line {
+  transition: all 0.3s ease;
+}
+
+/* --- Mobile nav dropdown --- */
+@media (max-width: 639px) {
+  .mobile-nav-dropdown {
+    background-color: rgba(251, 249, 236, 0.98);
+    border-radius: 12px;
+    padding: 1rem;
+    margin-top: 0.5rem;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+  }
+}
