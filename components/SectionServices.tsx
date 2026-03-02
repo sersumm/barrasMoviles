@@ -24,7 +24,7 @@ const services = [
   {
     icon: <SmileIcon />,
     title: "Bar Teens",
-    desc: "Diversion asegurada sin alcohol: smoothies, frapuccinos, mocktails, milkshakes y jugos naturales. Color, frescura y propuestas pensadas para fiestas de adolescentes y eventos familiares.",
+    desc: "Diversion asegurada sin alcohol: smoothies, milkshakes y jugos naturales. Color, frescura y propuestas pensadas para fiestas de adolescentes y eventos familiares.",
     featured: false,
     badge: null,
   },
