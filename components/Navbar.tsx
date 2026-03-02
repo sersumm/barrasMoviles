@@ -146,7 +146,7 @@ export default function Navbar() {
               className="inline-flex items-center gap-1 bg-gold text-dark border-2 border-gold font-semibold text-sm px-3 py-1.5 rounded-md btn-gold-custom"
             >
               <WhatsAppIcon className="w-4 h-4" />
-              Cotizar
+              Contáctanos
             </a>
           </li>
         </ul>
