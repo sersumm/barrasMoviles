@@ -1,0 +1,160 @@
+[00:00:09.549] Server  LOG     ✓ Ready in 8.5s
+[00:00:14.187] Server  LOG     ○ Compiling / ...
+[00:00:18.233] Server  ERROR   ⨯ ./app/globals.css:1260:1
+Parsing CSS source code failed
+  1258 |   line-height: 1.2;
+  1259 | }
+> 1260 | #
+       | ^
+  1261 |
+  1262 |
+  1263 | *:focus-visible {
+
+Invalid empty selector
+
+Import trace:
+  Client Component Browser:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+
+[00:00:21.216] Browser ERROR   uncaughtError: Error: ./app/globals.css:1260:1
+Parsing CSS source code failed
+  1258 |   line-height: 1.2;
+  1259 | }
+> 1260 | #
+       | ^
+  1261 |
+  1262 |
+  1263 | *:focus-visible {
+
+Invalid empty selector
+
+Import trace:
+  Client Component Browser:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+
+
+[00:00:21.784] Browser ERROR   ./app/globals.css:1260:1
+Parsing CSS source code failed
+  1258 |   line-height: 1.2;
+  1259 | }
+> 1260 | #
+       | ^
+  1261 |
+  1262 |
+  1263 | *:focus-visible {
+
+Invalid empty selector
+
+Import trace:
+  Client Component Browser:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+[00:00:22.122] Browser ERROR   ./app/globals.css:1260:1
+Parsing CSS source code failed
+  1258 |   line-height: 1.2;
+  1259 | }
+> 1260 | #
+       | ^
+  1261 |
+  1262 |
+  1263 | *:focus-visible {
+
+Invalid empty selector
+
+Import trace:
+  Client Component Browser:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+[00:00:23.197] Browser ERROR   ./app/globals.css:1260:1
+Parsing CSS source code failed
+  1258 |   line-height: 1.2;
+  1259 | }
+> 1260 | #
+       | ^
+  1261 |
+  1262 |
+  1263 | *:focus-visible {
+
+Invalid empty selector
+
+Import trace:
+  Client Component Browser:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+[00:00:39.137] Server  LOG     ✓ Compiled in 4.6s
+[00:00:41.973] Server  WARN    Image with src "/images/hero-bg.jpg" is using quality "85" which is not configured in images.qualities [75]. Please update your config to [75, 85].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[00:00:44.140] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:46.967] Browser WARN    Image with src "/images/hero-bg.jpg" is using quality "85" which is not configured in images.qualities [75]. Please update your config to [75, 85].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[00:02:19.536] Server  LOG     ✓ Compiled in 488ms
+[00:02:22.614] Server  LOG     ✓ Compiled in 737ms
+[00:02:28.622] Server  LOG     ✓ Compiled in 1278ms
+[00:03:12.056] Server  LOG     ✓ Compiled in 1169ms
+[00:03:17.538] Server  LOG     ✓ Compiled in 398ms
+[00:03:25.783] Server  LOG     ✓ Compiled in 465ms
+[00:03:35.844] Server  LOG     ✓ Compiled in 618ms
+[00:03:57.308] Server  WARN    Image with src "/images/hero-bg.jpg" is using quality "85" which is not configured in images.qualities [75]. Please update your config to [75, 85].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[00:04:01.449] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:05.728] Browser WARN    Image with src "/images/hero-bg.jpg" is using quality "85" which is not configured in images.qualities [75]. Please update your config to [75, 85].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[00:04:07.558] Browser WARN    Image with src "/images/evento-corporativo.jpg" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height.
+[00:05:50.199] Server  LOG     ✓ Compiled in 527ms
+[00:05:54.041] Server  LOG     ✓ Compiled in 429ms
+[00:05:57.006] Server  LOG     ✓ Compiled in 381ms
+[00:06:06.575] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:10.649] Browser WARN    Image with src "/images/hero-bg.jpg" is using quality "85" which is not configured in images.qualities [75]. Please update your config to [75, 85].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[00:06:12.786] Browser WARN    Image with src "/images/evento-corporativo.jpg" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height.
+[00:06:24.357] Server  LOG     ✓ Compiled in 537ms
+[00:06:30.049] Browser ERROR   ./app/globals.css:1260:2
+Parsing CSS source code failed
+  1258 |   line-height: 1.2;
+  1259 | }
+> 1260 |  {
+       |  ^
+  1261 |   font-family: var(--font-serif);
+  1262 |   color: var(--color-white);
+  1263 |   line-height: 1.2;
+
+Invalid empty selector
+
+Import trace:
+  Client Component Browser:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+[00:06:59.275] Browser ERROR   ./app/globals.css:1260:2
+Parsing CSS source code failed
+  1258 |   line-height: 1.2;
+  1259 | }
+> 1260 |  {
+       |  ^
+  1261 |   font-family: var(--font-serif);
+  1262 |   color: var(--color-white);
+  1263 |   line-height: 1.2;
+
+Invalid empty selector
+
+Import trace:
+  Client Component Browser:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.tsx [Server Component]
+[00:07:04.283] Server  LOG     ✓ Compiled in 375ms
+[00:07:11.513] Server  LOG     ✓ Compiled in 523ms
+[00:07:19.113] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:21.841] Browser WARN    Image with src "/images/hero-bg.jpg" is using quality "85" which is not configured in images.qualities [75]. Please update your config to [75, 85].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[00:07:21.841] Browser WARN    Image with src "/images/evento-corporativo.jpg" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height.
+[00:08:47.456] Server  LOG     ✓ Compiled in 436ms
+[00:09:22.493] Server  LOG     ✓ Compiled in 524ms
+[00:09:26.918] Server  LOG     ✓ Compiled in 234ms
+[00:10:26.560] Server  LOG     ✓ Compiled in 1192ms
+[00:10:34.420] Server  LOG     ✓ Compiled in 270ms
+[00:10:51.544] Server  LOG     ✓ Compiled in 124ms
+[00:10:54.725] Server  LOG     ✓ Compiled in 439ms
+[00:11:13.955] Server  LOG     ✓ Compiled in 234ms
+[00:11:18.568] Server  LOG     ✓ Compiled in 269ms

@@ -45,7 +45,7 @@ export default function SectionServices() {
           <span className="inline-block font-sans text-xs font-semibold tracking-[3px] uppercase text-beige mb-3">
             Nuestros servicios
           </span>
-          <h2 className="font-serif text-[2.5rem] font-bold text-white mb-6 text-balance max-lg:text-[2rem] max-md:text-[1.75rem] max-sm:text-[1.5rem]">
+          <h2 className="font-serif text-[2.5rem] font-bold !text-white mb-6 text-balance max-lg:text-[2rem] max-md:text-[1.75rem] max-sm:text-[1.5rem]">
             {"Elegi tu experiencia "}
             <span className="text-gold">Boston</span>
           </h2>

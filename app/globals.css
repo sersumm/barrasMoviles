@@ -7,6 +7,7 @@
 
 @theme inline {
   --color-bg: #fbf9ec;
+  --color-white: #fff;
   --color-gold: #c6a564;
   --color-gold-dark: #b08d4a;
   --color-olive: #7c774f;
@@ -42,12 +43,30 @@ a {
   text-decoration: none;
 }
 
-h1, h2, h3, h4, h5, h6 {
+
+h2, h3, h4, h5, h6 {
   font-family: var(--font-serif);
   color: var(--color-dark);
   line-height: 1.2;
 }
 
+h1 {
+  font-family: var(--font-serif);
+  color: var(--color-white);
+  line-height: 1.2;
+}
+
+.py-24 h3 {
+  font-family: var(--font-serif);
+  color: var(--color-white);
+  line-height: 1.2;
+}
+
+.py-20 h2 {
+  font-family: var(--font-serif);
+  color: var(--color-white);
+  line-height: 1.2;
+}
 /* --- Focus visible for keyboard navigation --- */
 *:focus-visible {
   outline: 2px solid var(--color-gold);
